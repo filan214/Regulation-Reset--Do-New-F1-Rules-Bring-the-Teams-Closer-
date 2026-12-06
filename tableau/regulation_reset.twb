@@ -4,6 +4,8 @@
   <document-format-change-manifest>
     <AccessibleZoneTabOrder />
     <AnimationOnByDefault />
+    <BasicButtonObject />
+    <BasicButtonObjectTextSupport />
     <AutoCreateAndUpdateDSDPhoneLayouts />
     <MarkAnimation />
     <ObjectModelEncapsulateLegacy />
@@ -672,10 +674,10 @@
       <column-instance column="[lineage_label]" derivation="None" name="[none:lineage_label:nk]" pivot="key" type="nominal" />
       <column-instance column="[Calculation_2026120600000000017]" derivation="None" name="[none:Calculation_2026120600000000017:nk]" pivot="key" type="nominal" />
       <extract count="-1" enabled="true" object-id="" units="records" user-specific="false">
-        <connection access_mode="readonly" authentication="auth-none" author-locale="en_US" class="hyper" dbname="Data/Extracts/regulation_reset.hyper" default-settings="yes" schema="Extract" sslmode="" tablename="Extract" update-time="12/06/2026 09:46:19 AM" username="tableau_internal_user">
+        <connection access_mode="readonly" authentication="auth-none" author-locale="en_US" class="hyper" dbname="Data/Extracts/regulation_reset.hyper" default-settings="yes" schema="Extract" sslmode="" tablename="Extract" update-time="12/06/2026 11:05:07 AM" username="tableau_internal_user">
           <relation name="Extract" table="[Extract].[Extract]" type="table" />
           <refresh>
-            <refresh-event add-from-file-path="Regulation Reset (tableau_flat.csv)" increment-value="%null%" refresh-type="create" rows-inserted="2806" timestamp-start="2026-12-06 09:46:19.058" />
+            <refresh-event add-from-file-path="Regulation Reset (tableau_flat.csv)" increment-value="%null%" refresh-type="create" rows-inserted="2806" timestamp-start="2026-12-06 11:05:07.248" />
           </refresh>
           <metadata-records>
             <metadata-record class="column">
@@ -2543,11 +2545,11 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
           <format attr="background-color" value="#1f1f28" />
         </style-rule>
       </style>
-      <size maxheight="4092" maxwidth="1200" minheight="4092" minwidth="1200" sizing-mode="fixed" />
+      <size maxheight="4160" maxwidth="1200" minheight="4160" minwidth="1200" sizing-mode="fixed" />
       <datasources />
       <zones>
         <zone h="100000" id="11" type-v2="layout-basic" w="100000" x="0" y="0">
-          <zone x="3333" y="684" w="93333" h="3910" id="12" type-v2="text">
+          <zone x="3333" y="673" w="93333" h="3846" id="12" type-v2="text">
             <formatted-text>
               <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="28">REGULATION RESET
 </run>
@@ -2561,7 +2563,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="padding" value="4" />
             </zone-style>
           </zone>
-          <zone x="3333" y="4888" w="30000" h="98" id="13" type-v2="empty">
+          <zone x="3333" y="4808" w="30000" h="96" id="13" type-v2="empty">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2570,7 +2572,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#ffd23f" />
             </zone-style>
           </zone>
-          <zone x="3333" y="4985" w="30000" h="1075" id="14" type-v2="text">
+          <zone x="3333" y="4904" w="30000" h="1058" id="14" type-v2="text">
             <formatted-text>
               <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11" fontalignment="1">Seasons</run>
             </formatted-text>
@@ -2583,7 +2585,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="6061" w="30000" h="2102" id="15" name="KPI Seasons" show-title="false">
+          <zone x="3333" y="5962" w="30000" h="2067" id="15" name="KPI Seasons" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2593,7 +2595,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="8162" w="30000" h="1075" id="16" type-v2="text">
+          <zone x="3333" y="8029" w="30000" h="1058" id="16" type-v2="text">
             <formatted-text>
               <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11" fontalignment="1">2014–2026 · four rulebooks</run>
             </formatted-text>
@@ -2606,7 +2608,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="35000" y="4888" w="30000" h="98" id="17" type-v2="empty">
+          <zone x="35000" y="4808" w="30000" h="96" id="17" type-v2="empty">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2615,7 +2617,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#ffd23f" />
             </zone-style>
           </zone>
-          <zone x="35000" y="4985" w="30000" h="1075" id="18" type-v2="text">
+          <zone x="35000" y="4904" w="30000" h="1058" id="18" type-v2="text">
             <formatted-text>
               <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11" fontalignment="1">Races held</run>
             </formatted-text>
@@ -2628,7 +2630,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="35000" y="6061" w="30000" h="2102" id="19" name="KPI Races" show-title="false">
+          <zone x="35000" y="5962" w="30000" h="2067" id="19" name="KPI Races" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2638,7 +2640,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="35000" y="8162" w="30000" h="1075" id="20" type-v2="text">
+          <zone x="35000" y="8029" w="30000" h="1058" id="20" type-v2="text">
             <formatted-text>
               <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11" fontalignment="1">2026 finale still to run</run>
             </formatted-text>
@@ -2651,7 +2653,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="66667" y="4888" w="30000" h="98" id="21" type-v2="empty">
+          <zone x="66667" y="4808" w="30000" h="96" id="21" type-v2="empty">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2660,7 +2662,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#ffd23f" />
             </zone-style>
           </zone>
-          <zone x="66667" y="4985" w="30000" h="1075" id="22" type-v2="text">
+          <zone x="66667" y="4904" w="30000" h="1058" id="22" type-v2="text">
             <formatted-text>
               <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11" fontalignment="1">Teams with a pole lap</run>
             </formatted-text>
@@ -2673,7 +2675,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="66667" y="6061" w="30000" h="2102" id="23" name="KPI Pole Teams" show-title="false">
+          <zone x="66667" y="5962" w="30000" h="2067" id="23" name="KPI Pole Teams" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2683,7 +2685,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="66667" y="8162" w="30000" h="1075" id="24" type-v2="text">
+          <zone x="66667" y="8029" w="30000" h="1058" id="24" type-v2="text">
             <formatted-text>
               <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11" fontalignment="1">Poles: Mercedes 137 · Red Bull 59</run>
             </formatted-text>
@@ -2696,7 +2698,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="9726" w="93333" h="4154" id="25" type-v2="text">
+          <zone x="3333" y="9567" w="93333" h="4087" id="25" type-v2="text">
             <formatted-text>
               <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="10">HOW TO READ
 </run>
@@ -2734,7 +2736,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="14370" w="93333" h="2590" id="26" type-v2="text">
+          <zone x="3333" y="14135" w="93333" h="2548" id="26" type-v2="text">
             <formatted-text>
               <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">1 · THE FIELD   </run>
               <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="17">The field closed up for 12 seasons. 2026 spread it out again.
@@ -2750,7 +2752,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="16960" w="93333" h="10264" id="27" name="Field Spread" show-title="false">
+          <zone x="3333" y="16683" w="93333" h="10096" id="27" name="Field Spread" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2760,7 +2762,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="27713" w="93333" h="2590" id="28" type-v2="text">
+          <zone x="3333" y="27260" w="93333" h="2548" id="28" type-v2="text">
             <formatted-text>
               <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">2 · WHO WAS FASTEST   </run>
               <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="17">2014–16: Mercedes was fastest in 51 of 55 dry sessions.
@@ -2776,7 +2778,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="30303" w="93333" h="12219" id="29" name="Gap Heatmap" show-title="false">
+          <zone x="3333" y="29808" w="93333" h="12019" id="29" name="Gap Heatmap" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2786,7 +2788,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="43011" w="93333" h="2590" id="30" type-v2="text">
+          <zone x="3333" y="42308" w="93333" h="2548" id="30" type-v2="text">
             <formatted-text>
               <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">3 · WHO WON   </run>
               <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="17">2023: Red Bull won 95.5% of races. 2024: most open year.
@@ -2802,7 +2804,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="45601" w="93333" h="5376" id="31" name="Dominance HHI" show-title="false">
+          <zone x="3333" y="44856" w="93333" h="5288" id="31" name="Dominance HHI" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2812,7 +2814,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="50978" w="93333" h="1369" id="32" type-v2="text">
+          <zone x="3333" y="50144" w="93333" h="1346" id="32" type-v2="text">
             <formatted-text>
               <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11">Share of races won, by team · 2022–25: Red Bull won 55 of 92</run>
             </formatted-text>
@@ -2825,7 +2827,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="52346" w="93333" h="7331" id="33" name="Win Share" show-title="false">
+          <zone x="3333" y="51490" w="93333" h="7212" id="33" name="Win Share" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2835,7 +2837,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="60166" w="93333" h="2590" id="34" type-v2="text">
+          <zone x="3333" y="59183" w="93333" h="2548" id="34" type-v2="text">
             <formatted-text>
               <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">4 · THE TABLE   </run>
               <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="17">Mercedes led the constructors' table in 9 of 13 seasons.
@@ -2851,7 +2853,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="62757" w="93333" h="17107" id="35" name="Pecking Order" show-title="false">
+          <zone x="3333" y="61731" w="93333" h="16827" id="35" name="Pecking Order" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2861,7 +2863,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="80352" w="93333" h="3421" id="36" type-v2="text">
+          <zone x="3333" y="79038" w="93333" h="3365" id="36" type-v2="text">
             <formatted-text>
               <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">5 · 2026 SO FAR   </run>
               <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="17">Mercedes leads 2026. Red Bull is closing in.
@@ -2884,7 +2886,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="83773" w="93333" h="9286" id="37" name="2026 By Round" show-title="false">
+          <zone x="3333" y="82404" w="93333" h="9135" id="37" name="2026 By Round" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2894,7 +2896,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="93548" w="93333" h="2835" id="38" type-v2="text">
+          <zone x="3333" y="92019" w="93333" h="2788" id="38" type-v2="text">
             <formatted-text>
               <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">THE ANSWER   </run>
               <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="15">New rules don't always shake up the order: 2022 kept the field tight, 2026 spread it out (slowest team 1.83% → 4.24% off pole).</run>
@@ -2908,7 +2910,35 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="96579" w="93333" h="2933" id="39" type-v2="text">
+          <zone x="3333" y="95096" w="66667" h="1346" id="39" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="12">Check a season or a team yourself: the Explorer has the race-by-race data.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="border-color" value="#000000" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+              <format attr="padding" value="12" />
+            </zone-style>
+          </zone>
+          <zone x="73333" y="95096" w="23333" h="1346" id="40" type-v2="dashboard-object">
+            <button action="tabdoc:goto-sheet window-id=&quot;{623CBF78-67F4-5131-9AC3-8F6AD8C50480}&quot;" button-type="text">
+              <button-visual-state>
+                <caption>Explore the data  →</caption>
+                <tooltip-text>Open the Explorer dashboard</tooltip-text>
+                <button-caption-font-style fontcolor="#15151e" fontname="Tableau Semibold" fontsize="12" />
+                <format attr="background-color" value="#ffd23f" />
+              </button-visual-state>
+            </button>
+            <zone-style>
+              <format attr="border-color" value="#000000" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="4" />
+            </zone-style>
+          </zone>
+          <zone x="3333" y="96635" w="93333" h="2885" id="41" type-v2="text">
             <formatted-text>
               <run fontcolor="#a9a9b8" fontname="Tableau Light" fontsize="9">Gap to pole = team's best qualifying lap ÷ fastest lap of the session − 1. Typical = median. Excludes 16 wet sessions and teams slower than 107% of pole. Pole = fastest lap in any qualifying round. Teams are followed across name changes (e.g. Toro Rosso → AlphaTauri → RB).
 </run>
@@ -2933,11 +2963,11 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
       </zones>
       <devicelayouts>
         <devicelayout auto-generated="true" name="Phone">
-          <size maxheight="5802" minheight="5802" sizing-mode="vscroll" />
+          <size maxheight="5959" minheight="5959" sizing-mode="vscroll" />
           <zones>
-            <zone h="100000" id="40" type-v2="layout-basic" w="100000" x="0" y="0">
-              <zone h="100000" id="41" param="vert" type-v2="layout-flow" w="100000" x="0" y="0">
-                <zone id="12" type-v2="text" fixed-size="288" is-fixed="true" x="0" w="100000" y="0" h="4964">
+            <zone h="100000" id="42" type-v2="layout-basic" w="100000" x="0" y="0">
+              <zone h="100000" id="43" param="vert" type-v2="layout-flow" w="100000" x="0" y="0">
+                <zone id="12" type-v2="text" fixed-size="288" is-fixed="true" x="0" w="100000" y="0" h="4833">
                   <formatted-text>
                     <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="28">REGULATION RESET
 </run>
@@ -2951,7 +2981,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="padding" value="4" />
                   </zone-style>
                 </zone>
-                <zone id="13" type-v2="empty" fixed-size="4" is-fixed="true" x="0" w="100000" y="4964" h="69">
+                <zone id="13" type-v2="empty" fixed-size="4" is-fixed="true" x="0" w="100000" y="4833" h="67">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -2960,7 +2990,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#ffd23f" />
                   </zone-style>
                 </zone>
-                <zone id="17" type-v2="empty" fixed-size="4" is-fixed="true" x="0" w="100000" y="5033" h="69">
+                <zone id="17" type-v2="empty" fixed-size="4" is-fixed="true" x="0" w="100000" y="4900" h="67">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -2969,7 +2999,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#ffd23f" />
                   </zone-style>
                 </zone>
-                <zone id="21" type-v2="empty" fixed-size="4" is-fixed="true" x="0" w="100000" y="5102" h="69">
+                <zone id="21" type-v2="empty" fixed-size="4" is-fixed="true" x="0" w="100000" y="4967" h="67">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -2978,7 +3008,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#ffd23f" />
                   </zone-style>
                 </zone>
-                <zone id="14" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="5171" h="1362">
+                <zone id="14" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="5034" h="1326">
                   <formatted-text>
                     <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11" fontalignment="1">Seasons</run>
                   </formatted-text>
@@ -2991,7 +3021,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="18" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="6532" h="1362">
+                <zone id="18" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="6360" h="1326">
                   <formatted-text>
                     <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11" fontalignment="1">Races held</run>
                   </formatted-text>
@@ -3004,7 +3034,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="22" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="7894" h="1362">
+                <zone id="22" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="7686" h="1326">
                   <formatted-text>
                     <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11" fontalignment="1">Teams with a pole lap</run>
                   </formatted-text>
@@ -3017,7 +3047,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="15" name="KPI Seasons" show-title="false" fixed-size="220" is-fixed="true" x="0" w="100000" y="9255" h="3792">
+                <zone id="15" name="KPI Seasons" show-title="false" fixed-size="220" is-fixed="true" x="0" w="100000" y="9012" h="3692">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3027,7 +3057,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="19" name="KPI Races" show-title="false" fixed-size="220" is-fixed="true" x="0" w="100000" y="13047" h="3792">
+                <zone id="19" name="KPI Races" show-title="false" fixed-size="220" is-fixed="true" x="0" w="100000" y="12703" h="3692">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3037,7 +3067,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="23" name="KPI Pole Teams" show-title="false" fixed-size="220" is-fixed="true" x="0" w="100000" y="16839" h="3792">
+                <zone id="23" name="KPI Pole Teams" show-title="false" fixed-size="220" is-fixed="true" x="0" w="100000" y="16395" h="3692">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3047,7 +3077,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="16" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="20631" h="1362">
+                <zone id="16" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="20087" h="1326">
                   <formatted-text>
                     <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11" fontalignment="1">2014–2026 · four rulebooks</run>
                   </formatted-text>
@@ -3060,7 +3090,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="20" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="21992" h="1362">
+                <zone id="20" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="21413" h="1326">
                   <formatted-text>
                     <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11" fontalignment="1">2026 finale still to run</run>
                   </formatted-text>
@@ -3073,7 +3103,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="24" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="23354" h="1362">
+                <zone id="24" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="22739" h="1326">
                   <formatted-text>
                     <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11" fontalignment="1">Poles: Mercedes 137 · Red Bull 59</run>
                   </formatted-text>
@@ -3086,7 +3116,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="25" type-v2="text" fixed-size="306" is-fixed="true" x="0" w="100000" y="24716" h="5274">
+                <zone id="25" type-v2="text" fixed-size="306" is-fixed="true" x="0" w="100000" y="24064" h="5135">
                   <formatted-text>
                     <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="10">HOW TO READ
 </run>
@@ -3124,7 +3154,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="26" type-v2="text" fixed-size="191" is-fixed="true" x="0" w="100000" y="29990" h="3292">
+                <zone id="26" type-v2="text" fixed-size="191" is-fixed="true" x="0" w="100000" y="29200" h="3205">
                   <formatted-text>
                     <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">1 · THE FIELD   </run>
                     <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="17">The field closed up for 12 seasons. 2026 spread it out again.
@@ -3140,7 +3170,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="27" name="Field Spread" show-title="false" fixed-size="420" is-fixed="true" x="0" w="100000" y="33282" h="7239">
+                <zone id="27" name="Field Spread" show-title="false" fixed-size="420" is-fixed="true" x="0" w="100000" y="32405" h="7048">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3150,7 +3180,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="28" type-v2="text" fixed-size="191" is-fixed="true" x="0" w="100000" y="40521" h="3292">
+                <zone id="28" type-v2="text" fixed-size="191" is-fixed="true" x="0" w="100000" y="39453" h="3205">
                   <formatted-text>
                     <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">2 · WHO WAS FASTEST   </run>
                     <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="17">2014–16: Mercedes was fastest in 51 of 55 dry sessions.
@@ -3166,7 +3196,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="29" name="Gap Heatmap" show-title="false" fixed-size="500" is-fixed="true" x="0" w="100000" y="43812" h="8618">
+                <zone id="29" name="Gap Heatmap" show-title="false" fixed-size="500" is-fixed="true" x="0" w="100000" y="42658" h="8391">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3176,7 +3206,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="30" type-v2="text" fixed-size="191" is-fixed="true" x="0" w="100000" y="52430" h="3292">
+                <zone id="30" type-v2="text" fixed-size="191" is-fixed="true" x="0" w="100000" y="51049" h="3205">
                   <formatted-text>
                     <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">3 · WHO WON   </run>
                     <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="17">2023: Red Bull won 95.5% of races. 2024: most open year.
@@ -3192,7 +3222,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="31" name="Dominance HHI" show-title="false" fixed-size="220" is-fixed="true" x="0" w="100000" y="55722" h="3792">
+                <zone id="31" name="Dominance HHI" show-title="false" fixed-size="220" is-fixed="true" x="0" w="100000" y="54254" h="3692">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3202,7 +3232,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="32" type-v2="text" fixed-size="101" is-fixed="true" x="0" w="100000" y="59514" h="1741">
+                <zone id="32" type-v2="text" fixed-size="101" is-fixed="true" x="0" w="100000" y="57946" h="1695">
                   <formatted-text>
                     <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="11">Share of races won, by team · 2022–25: Red Bull won 55 of 92</run>
                   </formatted-text>
@@ -3215,7 +3245,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="33" name="Win Share" show-title="false" fixed-size="300" is-fixed="true" x="0" w="100000" y="61255" h="5171">
+                <zone id="33" name="Win Share" show-title="false" fixed-size="300" is-fixed="true" x="0" w="100000" y="59641" h="5034">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3225,7 +3255,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="34" type-v2="text" fixed-size="191" is-fixed="true" x="0" w="100000" y="66425" h="3292">
+                <zone id="34" type-v2="text" fixed-size="191" is-fixed="true" x="0" w="100000" y="64675" h="3205">
                   <formatted-text>
                     <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">4 · THE TABLE   </run>
                     <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="17">Mercedes led the constructors' table in 9 of 13 seasons.
@@ -3241,7 +3271,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="35" name="Pecking Order" show-title="false" fixed-size="700" is-fixed="true" x="0" w="100000" y="69717" h="12065">
+                <zone id="35" name="Pecking Order" show-title="false" fixed-size="700" is-fixed="true" x="0" w="100000" y="67881" h="11747">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3251,7 +3281,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="36" type-v2="text" fixed-size="252" is-fixed="true" x="0" w="100000" y="81782" h="4343">
+                <zone id="36" type-v2="text" fixed-size="252" is-fixed="true" x="0" w="100000" y="79627" h="4229">
                   <formatted-text>
                     <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">5 · 2026 SO FAR   </run>
                     <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="17">Mercedes leads 2026. Red Bull is closing in.
@@ -3274,7 +3304,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="37" name="2026 By Round" show-title="false" fixed-size="380" is-fixed="true" x="0" w="100000" y="86125" h="6549">
+                <zone id="37" name="2026 By Round" show-title="false" fixed-size="380" is-fixed="true" x="0" w="100000" y="83856" h="6377">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3284,7 +3314,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="38" type-v2="text" fixed-size="209" is-fixed="true" x="0" w="100000" y="92675" h="3602">
+                <zone id="38" type-v2="text" fixed-size="209" is-fixed="true" x="0" w="100000" y="90233" h="3507">
                   <formatted-text>
                     <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">THE ANSWER   </run>
                     <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="15">New rules don't always shake up the order: 2022 kept the field tight, 2026 spread it out (slowest team 1.83% → 4.24% off pole).</run>
@@ -3298,7 +3328,35 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="39" type-v2="text" fixed-size="216" is-fixed="true" x="0" w="100000" y="96277" h="3723">
+                <zone id="39" type-v2="text" fixed-size="101" is-fixed="true" x="0" w="100000" y="93741" h="1695">
+                  <formatted-text>
+                    <run fontcolor="#a9a9b8" fontname="Tableau Book" fontsize="12">Check a season or a team yourself: the Explorer has the race-by-race data.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="0" />
+                    <format attr="padding" value="12" />
+                  </zone-style>
+                </zone>
+                <zone id="40" type-v2="dashboard-object" fixed-size="56" is-fixed="true" x="0" w="100000" y="95435" h="940">
+                  <button action="tabdoc:goto-sheet window-id=&quot;{623CBF78-67F4-5131-9AC3-8F6AD8C50480}&quot;" button-type="text">
+                    <button-visual-state>
+                      <caption>Explore the data  →</caption>
+                      <tooltip-text>Open the Explorer dashboard</tooltip-text>
+                      <button-caption-font-style fontcolor="#15151e" fontname="Tableau Semibold" fontsize="12" />
+                      <format attr="background-color" value="#ffd23f" />
+                    </button-visual-state>
+                  </button>
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                  </zone-style>
+                </zone>
+                <zone id="41" type-v2="text" fixed-size="216" is-fixed="true" x="0" w="100000" y="96375" h="3625">
                   <formatted-text>
                     <run fontcolor="#a9a9b8" fontname="Tableau Light" fontsize="9">Gap to pole = team's best qualifying lap ÷ fastest lap of the session − 1. Typical = median. Excludes 16 wet sessions and teams slower than 107% of pole. Pole = fastest lap in any qualifying round. Teams are followed across name changes (e.g. Toro Rosso → AlphaTauri → RB).
 </run>
@@ -3352,8 +3410,8 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
       <size maxheight="900" maxwidth="1200" minheight="900" minwidth="1200" sizing-mode="fixed" />
       <datasources />
       <zones>
-        <zone h="100000" id="42" type-v2="layout-basic" w="100000" x="0" y="0">
-          <zone x="1667" y="667" w="96667" h="12222" id="43" type-v2="text">
+        <zone h="100000" id="44" type-v2="layout-basic" w="100000" x="0" y="0">
+          <zone x="1667" y="667" w="74167" h="12222" id="45" type-v2="text">
             <formatted-text>
               <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="18">EXPLORE THE DATA
 </run>
@@ -3367,7 +3425,23 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="padding" value="4" />
             </zone-style>
           </zone>
-          <zone x="1667" y="13333" w="23333" h="6222" id="44" mode="compact" param="[Parameters].[p_era]" type-v2="paramctrl">
+          <zone x="76667" y="2222" w="21667" h="5333" id="46" type-v2="dashboard-object">
+            <button action="tabdoc:goto-sheet window-id=&quot;{9FB6790E-4C3E-52A2-9F9A-F6D9D399D82B}&quot;" button-type="text">
+              <button-visual-state>
+                <caption>←  Back to story</caption>
+                <tooltip-text>Return to the Regulation Reset story</tooltip-text>
+                <button-caption-font-style fontcolor="#15151e" fontname="Tableau Semibold" fontsize="12" />
+                <format attr="background-color" value="#ffd23f" />
+              </button-visual-state>
+            </button>
+            <zone-style>
+              <format attr="border-color" value="#000000" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="4" />
+            </zone-style>
+          </zone>
+          <zone x="1667" y="13333" w="23333" h="6222" id="47" mode="compact" param="[Parameters].[p_era]" type-v2="paramctrl">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -3376,7 +3450,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="26667" y="13333" w="23333" h="6222" id="45" mode="compact" param="[Parameters].[p_season]" type-v2="paramctrl">
+          <zone x="26667" y="13333" w="23333" h="6222" id="48" mode="compact" param="[Parameters].[p_season]" type-v2="paramctrl">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -3385,7 +3459,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="51667" y="13333" w="23333" h="6222" id="46" mode="compact" param="[Parameters].[p_lineage]" type-v2="paramctrl">
+          <zone x="51667" y="13333" w="23333" h="6222" id="49" mode="compact" param="[Parameters].[p_lineage]" type-v2="paramctrl">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -3394,7 +3468,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="1667" y="20222" w="66667" h="4889" id="47" type-v2="text">
+          <zone x="1667" y="20222" w="66667" h="4889" id="50" type-v2="text">
             <formatted-text>
               <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="12">Gap to pole, race by race · pick a season above to zoom in</run>
             </formatted-text>
@@ -3407,7 +3481,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="1667" y="25111" w="66667" h="43333" id="48" name="Explorer Gap By Round" show-title="false">
+          <zone x="1667" y="25111" w="66667" h="43333" id="51" name="Explorer Gap By Round" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -3417,7 +3491,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="69167" y="20222" w="29167" h="4889" id="49" type-v2="text">
+          <zone x="69167" y="20222" w="29167" h="4889" id="52" type-v2="text">
             <formatted-text>
               <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="12">Typical gap to pole, by team</run>
             </formatted-text>
@@ -3430,7 +3504,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="69167" y="25111" w="29167" h="43333" id="50" name="Explorer Lineage Median" show-title="false">
+          <zone x="69167" y="25111" w="29167" h="43333" id="53" name="Explorer Lineage Median" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -3440,7 +3514,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="1667" y="69333" w="96667" h="4889" id="51" type-v2="text">
+          <zone x="1667" y="69333" w="96667" h="4889" id="54" type-v2="text">
             <formatted-text>
               <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="12">Typical gap to pole, by season</run>
             </formatted-text>
@@ -3453,7 +3527,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="1667" y="74222" w="96667" h="20444" id="52" name="Explorer Season Trend" show-title="false">
+          <zone x="1667" y="74222" w="96667" h="20444" id="55" name="Explorer Season Trend" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -3463,7 +3537,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="1667" y="95111" w="96667" h="4444" id="53" type-v2="text">
+          <zone x="1667" y="95111" w="96667" h="4444" id="56" type-v2="text">
             <formatted-text>
               <run fontcolor="#a9a9b8" fontname="Tableau Light" fontsize="9">Gap to pole in %, lower = faster · excludes wet sessions and teams outside 107% · Data: Jolpica-F1 API · made by Filan</run>
             </formatted-text>
@@ -3486,11 +3560,11 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
       </zones>
       <devicelayouts>
         <devicelayout auto-generated="true" name="Phone">
-          <size maxheight="1675" minheight="1675" sizing-mode="vscroll" />
+          <size maxheight="1723" minheight="1723" sizing-mode="vscroll" />
           <zones>
-            <zone h="100000" id="54" type-v2="layout-basic" w="100000" x="0" y="0">
-              <zone h="100000" id="55" param="vert" type-v2="layout-flow" w="100000" x="0" y="0">
-                <zone id="43" type-v2="text" fixed-size="198" is-fixed="true" x="0" w="100000" y="0" h="11821">
+            <zone h="100000" id="57" type-v2="layout-basic" w="100000" x="0" y="0">
+              <zone h="100000" id="58" param="vert" type-v2="layout-flow" w="100000" x="0" y="0">
+                <zone id="45" type-v2="text" fixed-size="198" is-fixed="true" x="0" w="100000" y="0" h="11492">
                   <formatted-text>
                     <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="18">EXPLORE THE DATA
 </run>
@@ -3504,7 +3578,23 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="padding" value="4" />
                   </zone-style>
                 </zone>
-                <zone id="44" mode="compact" param="[Parameters].[p_era]" type-v2="paramctrl" fixed-size="56" is-fixed="true" x="0" w="100000" y="11821" h="3343">
+                <zone id="46" type-v2="dashboard-object" fixed-size="48" is-fixed="true" x="0" w="100000" y="11492" h="2786">
+                  <button action="tabdoc:goto-sheet window-id=&quot;{9FB6790E-4C3E-52A2-9F9A-F6D9D399D82B}&quot;" button-type="text">
+                    <button-visual-state>
+                      <caption>←  Back to story</caption>
+                      <tooltip-text>Return to the Regulation Reset story</tooltip-text>
+                      <button-caption-font-style fontcolor="#15151e" fontname="Tableau Semibold" fontsize="12" />
+                      <format attr="background-color" value="#ffd23f" />
+                    </button-visual-state>
+                  </button>
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                  </zone-style>
+                </zone>
+                <zone id="47" mode="compact" param="[Parameters].[p_era]" type-v2="paramctrl" fixed-size="56" is-fixed="true" x="0" w="100000" y="14277" h="3250">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3513,7 +3603,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="45" mode="compact" param="[Parameters].[p_season]" type-v2="paramctrl" fixed-size="56" is-fixed="true" x="0" w="100000" y="15164" h="3343">
+                <zone id="48" mode="compact" param="[Parameters].[p_season]" type-v2="paramctrl" fixed-size="56" is-fixed="true" x="0" w="100000" y="17528" h="3250">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3522,7 +3612,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="46" mode="compact" param="[Parameters].[p_lineage]" type-v2="paramctrl" fixed-size="56" is-fixed="true" x="0" w="100000" y="18507" h="3343">
+                <zone id="49" mode="compact" param="[Parameters].[p_lineage]" type-v2="paramctrl" fixed-size="56" is-fixed="true" x="0" w="100000" y="20778" h="3250">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3531,7 +3621,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="47" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="21851" h="4716">
+                <zone id="50" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="24028" h="4585">
                   <formatted-text>
                     <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="12">Gap to pole, race by race · pick a season above to zoom in</run>
                   </formatted-text>
@@ -3544,7 +3634,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="49" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="26567" h="4716">
+                <zone id="52" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="28613" h="4585">
                   <formatted-text>
                     <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="12">Typical gap to pole, by team</run>
                   </formatted-text>
@@ -3557,7 +3647,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="48" name="Explorer Gap By Round" show-title="false" fixed-size="390" is-fixed="true" x="0" w="100000" y="31284" h="23284">
+                <zone id="51" name="Explorer Gap By Round" show-title="false" fixed-size="390" is-fixed="true" x="0" w="100000" y="33198" h="22635">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3567,7 +3657,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="50" name="Explorer Lineage Median" show-title="false" fixed-size="390" is-fixed="true" x="0" w="100000" y="54567" h="23284">
+                <zone id="53" name="Explorer Lineage Median" show-title="false" fixed-size="390" is-fixed="true" x="0" w="100000" y="55833" h="22635">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3577,7 +3667,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="51" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="77851" h="4716">
+                <zone id="54" type-v2="text" fixed-size="79" is-fixed="true" x="0" w="100000" y="78468" h="4585">
                   <formatted-text>
                     <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="12">Typical gap to pole, by season</run>
                   </formatted-text>
@@ -3590,7 +3680,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="52" name="Explorer Season Trend" show-title="false" fixed-size="220" is-fixed="true" x="0" w="100000" y="82567" h="13134">
+                <zone id="55" name="Explorer Season Trend" show-title="false" fixed-size="220" is-fixed="true" x="0" w="100000" y="83053" h="12768">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3600,7 +3690,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="53" type-v2="text" fixed-size="72" is-fixed="true" x="0" w="100000" y="95701" h="4299">
+                <zone id="56" type-v2="text" fixed-size="72" is-fixed="true" x="0" w="100000" y="95821" h="4179">
                   <formatted-text>
                     <run fontcolor="#a9a9b8" fontname="Tableau Light" fontsize="9">Gap to pole in %, lower = faster · excludes wet sessions and teams outside 107% · Data: Jolpica-F1 API · made by Filan</run>
                   </formatted-text>
