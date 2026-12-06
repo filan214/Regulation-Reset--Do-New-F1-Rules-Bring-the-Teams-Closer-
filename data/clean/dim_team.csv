@@ -1,0 +1,23 @@
+constructor_id,team_name_display,lineage_id,lineage_name
+mercedes,Mercedes,mercedes,Mercedes
+ferrari,Ferrari,ferrari,Ferrari
+red_bull,Red Bull,red_bull,Red Bull
+mclaren,McLaren,mclaren,McLaren
+williams,Williams,williams,Williams
+haas,Haas,haas,Haas
+lotus_f1,Lotus F1,enstone,Enstone (Lotus / Renault / Alpine)
+renault,Renault,enstone,Enstone (Lotus / Renault / Alpine)
+alpine,Alpine,enstone,Enstone (Lotus / Renault / Alpine)
+force_india,Force India,silverstone,Silverstone (Force India / Racing Point / Aston Martin)
+racing_point,Racing Point,silverstone,Silverstone (Force India / Racing Point / Aston Martin)
+aston_martin,Aston Martin,silverstone,Silverstone (Force India / Racing Point / Aston Martin)
+toro_rosso,Toro Rosso,faenza,Faenza (Toro Rosso / AlphaTauri / RB)
+alphatauri,AlphaTauri,faenza,Faenza (Toro Rosso / AlphaTauri / RB)
+rb,RB,faenza,Faenza (Toro Rosso / AlphaTauri / RB)
+sauber,Sauber,hinwil,Hinwil (Sauber / Alfa Romeo / Audi)
+alfa,Alfa Romeo,hinwil,Hinwil (Sauber / Alfa Romeo / Audi)
+audi,Audi,hinwil,Hinwil (Sauber / Alfa Romeo / Audi)
+marussia,Marussia,marussia,Marussia
+manor,Manor,manor,Manor
+caterham,Caterham,caterham,Caterham
+cadillac,Cadillac,cadillac,Cadillac

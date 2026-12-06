@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Tableau temp files
+tableau/~*.twbr
+*.twbr
+hyperd*.log
+*.tmp
+
+# API call timestamps (local rate-limit state only)
+data/raw/_request_log.json
+
+# Screenshots of earlier design rounds; only the current round is published
+docs/renders/round[1-5]_*.png
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Showcase-only repository: the Python pipeline stays private
+src/
+requirements.txt
+docs/publish_to_public.md
+docs/findings.md
+docs/design_brief.md
