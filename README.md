@@ -4,7 +4,7 @@ Formula 1 rewrote its technical rules in 2014, 2017, 2022 and 2026. This project
 was from the fastest qualifying lap in every session from 2014 to 2026, then shows in a Tableau story whether
 each new rulebook pulled the field together or pushed it apart.
 
-- **Tableau Public:** _add the link after publishing_
+- **Tableau Public:** https://public.tableau.com:9443/views/RegulationResetDoNewF1RulesBringtheTeamsCloser/RegulationReset?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 - **Workbook:** `tableau/regulation_reset.twbx`, opens in Tableau Desktop or Tableau Public Desktop 2026.2 or newer
 - **Data:** [Jolpica-F1 API](https://github.com/jolpica/jolpica-f1), up to 2026 round 22. Made by Filan.
 
