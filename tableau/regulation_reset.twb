@@ -656,7 +656,7 @@
         <calculation class="tableau" formula="[is_kept] = 1" />
       </column>
       <column caption="Field Spread Note" datatype="string" name="[Calculation_2026120600000000013]" role="measure" type="nominal">
-        <calculation class="tableau" formula="IF ATTR([season]) = 2014 OR ATTR([season]) = 2022 OR ATTR([season]) = 2026 THEN STR(ATTR([season])) + ': ' + STR(ROUND([Calculation_2026120600000000002], 2)) + '%' END" />
+        <calculation class="tableau" formula="IF ATTR([season]) = 2014 OR ATTR([season]) = 2022 OR ATTR([season]) = 2026 THEN STR(ATTR([season])) + CHAR(10) + STR(ROUND([Calculation_2026120600000000002], 2)) + '%' END" />
       </column>
       <column caption="Gap to pole (%)" datatype="real" default-format="n0.00" name="[Calculation_2026120600000000014]" role="measure" type="quantitative">
         <calculation class="tableau" formula="IF [is_kept] = 1 THEN [gap_to_pole_pct] END" />
@@ -674,10 +674,10 @@
       <column-instance column="[lineage_label]" derivation="None" name="[none:lineage_label:nk]" pivot="key" type="nominal" />
       <column-instance column="[Calculation_2026120600000000017]" derivation="None" name="[none:Calculation_2026120600000000017:nk]" pivot="key" type="nominal" />
       <extract count="-1" enabled="true" object-id="" units="records" user-specific="false">
-        <connection access_mode="readonly" authentication="auth-none" author-locale="en_US" class="hyper" dbname="Data/Extracts/regulation_reset.hyper" default-settings="yes" schema="Extract" sslmode="" tablename="Extract" update-time="12/06/2026 11:05:07 AM" username="tableau_internal_user">
+        <connection access_mode="readonly" authentication="auth-none" author-locale="en_US" class="hyper" dbname="Data/Extracts/regulation_reset.hyper" default-settings="yes" schema="Extract" sslmode="" tablename="Extract" update-time="12/25/2026 07:43:48 AM" username="tableau_internal_user">
           <relation name="Extract" table="[Extract].[Extract]" type="table" />
           <refresh>
-            <refresh-event add-from-file-path="Regulation Reset (tableau_flat.csv)" increment-value="%null%" refresh-type="create" rows-inserted="2806" timestamp-start="2026-12-06 11:05:07.248" />
+            <refresh-event add-from-file-path="Regulation Reset (tableau_flat.csv)" increment-value="%null%" refresh-type="create" rows-inserted="2806" timestamp-start="2026-12-25 07:43:48.644" />
           </refresh>
           <metadata-records>
             <metadata-record class="column">
@@ -1558,7 +1558,7 @@
               <calculation class="tableau" formula="MEDIAN(IF [is_session_first] = 1 THEN [Calculation_2026120600000000001] END)" />
             </column>
             <column caption="Field Spread Note" datatype="string" name="[Calculation_2026120600000000013]" role="measure" type="nominal">
-              <calculation class="tableau" formula="IF ATTR([season]) = 2014 OR ATTR([season]) = 2022 OR ATTR([season]) = 2026 THEN STR(ATTR([season])) + ': ' + STR(ROUND([Calculation_2026120600000000002], 2)) + '%' END" />
+              <calculation class="tableau" formula="IF ATTR([season]) = 2014 OR ATTR([season]) = 2022 OR ATTR([season]) = 2026 THEN STR(ATTR([season])) + CHAR(10) + STR(ROUND([Calculation_2026120600000000002], 2)) + '%' END" />
             </column>
             <column-instance column="[Calculation_2026120600000000013]" derivation="User" name="[usr:Calculation_2026120600000000013:nk]" pivot="key" type="nominal" />
             <column-instance column="[Calculation_2026120600000000002]" derivation="User" name="[usr:Calculation_2026120600000000002:qk]" pivot="key" type="quantitative" />
@@ -1587,6 +1587,7 @@
           </style-rule>
           <style-rule element="header">
             <format attr="background-color" value="#1f1f28" />
+            <format attr="height" value="66" field="[federated.0rr1regulationreset2014x2026].[none:era_label:nk]" />
           </style-rule>
           <style-rule element="cell">
             <format attr="color" value="#a9a9b8" />
@@ -2752,7 +2753,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="16683" w="93333" h="10096" id="27" name="Field Spread" show-title="false">
+          <zone x="3333" y="16683" w="93333" h="10817" id="27" name="Field Spread" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -2762,7 +2763,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="27260" w="93333" h="2548" id="28" type-v2="text">
+          <zone x="3333" y="27981" w="93333" h="2548" id="28" type-v2="text">
             <formatted-text>
               <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">2 · WHO WAS FASTEST   </run>
               <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="17">2014–16: Mercedes was fastest in 51 of 55 dry sessions.
@@ -2778,7 +2779,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
               <format attr="background-color" value="#1f1f28" />
             </zone-style>
           </zone>
-          <zone x="3333" y="29808" w="93333" h="12019" id="29" name="Gap Heatmap" show-title="false">
+          <zone x="3333" y="30529" w="93333" h="11298" id="29" name="Gap Heatmap" show-title="false">
             <zone-style>
               <format attr="border-color" value="#000000" />
               <format attr="border-style" value="none" />
@@ -3170,7 +3171,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="27" name="Field Spread" show-title="false" fixed-size="420" is-fixed="true" x="0" w="100000" y="32405" h="7048">
+                <zone id="27" name="Field Spread" show-title="false" fixed-size="450" is-fixed="true" x="0" w="100000" y="32405" h="7552">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
@@ -3180,7 +3181,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="28" type-v2="text" fixed-size="191" is-fixed="true" x="0" w="100000" y="39453" h="3205">
+                <zone id="28" type-v2="text" fixed-size="191" is-fixed="true" x="0" w="100000" y="39956" h="3205">
                   <formatted-text>
                     <run fontcolor="#ffd23f" fontname="Tableau Semibold" fontsize="11">2 · WHO WAS FASTEST   </run>
                     <run fontcolor="#f2f2f5" fontname="Tableau Semibold" fontsize="17">2014–16: Mercedes was fastest in 51 of 55 dry sessions.
@@ -3196,7 +3197,7 @@ Fastest lap: &lt;[federated.0rr1regulationreset2014x2026].[avg:pole_time_s:qk]&g
                     <format attr="background-color" value="#1f1f28" />
                   </zone-style>
                 </zone>
-                <zone id="29" name="Gap Heatmap" show-title="false" fixed-size="500" is-fixed="true" x="0" w="100000" y="42658" h="8391">
+                <zone id="29" name="Gap Heatmap" show-title="false" fixed-size="470" is-fixed="true" x="0" w="100000" y="43162" h="7887">
                   <zone-style>
                     <format attr="border-color" value="#000000" />
                     <format attr="border-style" value="none" />
